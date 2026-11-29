@@ -1,88 +1,115 @@
-
 <div align="center">
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║   > SHEP — Full-Stack Engineer & Systems Builder             ║
-║   > Self-hoster. Ships on his own iron. No cap.              ║
-║   > TypeScript for everything. Rust when it has to be fast.  ║
-║   > Bun over Node. Always. Non-negotiable.                   ║
+║   > NODIRBEK BOKIEV  Full-Stack Developer, Busan             ║
+║   > Payments, Web3 and AI integration                        ║
+║   > Python, TypeScript, Java                                 ║
+║   > Open to opportunities                                    ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-[![Portfolio](https://img.shields.io/badge/◈_PORTFOLIO-glasscube.uz%2Fportfolio-00ff88?style=for-the-badge&labelColor=020c06&color=00ff88)](https://glasscube.uz/portfolio.html)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-glasscube.uz-c2410c?style=for-the-badge&labelColor=0d1117)](https://glasscube.uz)
 &nbsp;
-![Status](https://img.shields.io/badge/STATUS-ONLINE-00ff88?style=for-the-badge&labelColor=020c06)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nodirbek--bokiev-30363d?style=for-the-badge&labelColor=0d1117)](https://www.linkedin.com/in/nodirbek-bokiev)
 &nbsp;
-![Host](https://img.shields.io/badge/HOST-SELF__HOSTED_VPS-00e5ff?style=for-the-badge&labelColor=020c06)
+[![Telegram](https://img.shields.io/badge/Telegram-@RBNNB-30363d?style=for-the-badge&logo=telegram&logoColor=ff7a3d&labelColor=0d1117)](https://t.me/RBNNB)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-worknadir95@gmail.com-30363d?style=for-the-badge&logo=gmail&logoColor=ff7a3d&labelColor=0d1117)](mailto:worknadir95@gmail.com)
 
 </div>
+
+---
+
+### `// NOW`
+
+**Full-Stack Platform Developer at [Circular Solution](https://circularsolution.net)**, Busan (2026-07 to present)
+
+- Integrated Toss Payments and Polar across 4+ company platforms, subscriptions and one-time payments end to end
+- Built USDC stablecoin payments for B2B trade on the company marketplace, with MoonPay for fiat ramping
+- Backend services in FastAPI, Spring Boot and NestJS, React frontends
+
+**Before:** Full-Stack Engineer at [TARMOQDA](https://tarmoqda.uz) (remote, 2025-12 to 2026-07): built a job platform end to end, owned the backend and APIs for the mobile team, integrated Hamkorbank card payments. Full-Stack Developer at [SRZ MEMOR](https://srzmemor.uz) (part-time, 2025-03 to 2025-11).
+
+**Education:** Computer Science, Dongseo University, Busan (2021 to 2025)
+
+---
+
+### `// SELECTED WORK`
+
+| Project | What it is | Links |
+|---|---|---|
+| **Breeze** · 3rd place, DIVE 2025 | Smartwatch app for safety at sea: tap-to-call emergency, typhoon alerts, AI fishing advice. I led the team | [code](https://github.com/nodiry/DIVE2025) |
+| **USDC Wallet** · testnet | USDC wallet on Base with gasless transfers and a MoonPay on-ramp | [live](https://wallet.glasscube.uz) · [code](https://github.com/nodiry/wallet) |
+| **Secure Chat** · used by my team | End-to-end encrypted chat that stores nothing | [live](https://chat.glasscube.uz) · [code](https://github.com/nodiry/chat-demo) |
+| **SmartScheduler** · award-winning paper | Graduation project: webcam focus tracking and adaptive study plans | [live](https://study.glasscube.uz) · [code](https://github.com/nodiry/smart-study-scheduler) |
+| **Algorithm Visualizer** | 19 algorithms with animations and synced code in TypeScript, Rust and Java | [live](https://algorithm.glasscube.uz) · [code](https://github.com/nodiry/algorithms) |
+
+More on [glasscube.uz](https://glasscube.uz).
 
 ---
 
 <div align="center">
 
+### `// PAYMENTS & WEB3`
+
+![Toss Payments](https://img.shields.io/badge/Toss_Payments-PRODUCTION-c2410c?style=flat-square&labelColor=0d1117)
+![Polar](https://img.shields.io/badge/Polar-PRODUCTION-c2410c?style=flat-square&labelColor=0d1117)
+![MoonPay](https://img.shields.io/badge/MoonPay-ON__RAMP-c2410c?style=flat-square&labelColor=0d1117)
+![Hamkorbank](https://img.shields.io/badge/Hamkorbank-CARDS-30363d?style=flat-square&labelColor=0d1117)
+![USDC](https://img.shields.io/badge/USDC-STABLECOIN-c2410c?style=flat-square&labelColor=0d1117)
+![Ethereum](https://img.shields.io/badge/Ethereum-BASE-30363d?style=flat-square&logo=ethereum&logoColor=ff7a3d&labelColor=0d1117)
+![Coinbase CDP](https://img.shields.io/badge/Coinbase_CDP-GASLESS-30363d?style=flat-square&logo=coinbase&logoColor=ff7a3d&labelColor=0d1117)
+![Circle](https://img.shields.io/badge/Circle-USDC-30363d?style=flat-square&labelColor=0d1117)
+
 ### `// LANGUAGES`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-PRIMARY-00ff88?style=flat-square&logo=typescript&logoColor=00ff88&labelColor=040f0a)
-![Rust](https://img.shields.io/badge/Rust-PERFORMANCE-00ff88?style=flat-square&logo=rust&logoColor=00ff88&labelColor=040f0a)
-![Python](https://img.shields.io/badge/Python-AI_%26_DATA-00e5ff?style=flat-square&logo=python&logoColor=00e5ff&labelColor=040f0a)
-![Java](https://img.shields.io/badge/Java-LEGACY-555?style=flat-square&logo=openjdk&logoColor=aaa&labelColor=040f0a)
+![Python](https://img.shields.io/badge/Python-c2410c?style=flat-square&logo=python&logoColor=ff7a3d&labelColor=0d1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square&logo=typescript&logoColor=ff7a3d&labelColor=0d1117)
+![Java](https://img.shields.io/badge/Java-c2410c?style=flat-square&logo=openjdk&logoColor=ff7a3d&labelColor=0d1117)
 
-### `// RUNTIME & BACKEND`
+### `// BACKEND`
 
-![Bun](https://img.shields.io/badge/Bun-RUNTIME-00ff88?style=flat-square&logo=bun&logoColor=00ff88&labelColor=040f0a)
-![Elysia](https://img.shields.io/badge/Elysia-PRIMARY-00ff88?style=flat-square&logoColor=00ff88&labelColor=040f0a)
-![Fastify](https://img.shields.io/badge/Fastify-FALLBACK-00e5ff?style=flat-square&logo=fastify&logoColor=00e5ff&labelColor=040f0a)
-![Express](https://img.shields.io/badge/Express-LAST_RESORT-555?style=flat-square&logo=express&logoColor=aaa&labelColor=040f0a)
-![FastAPI](https://img.shields.io/badge/FastAPI-PYTHON_ONLY-00e5ff?style=flat-square&logo=fastapi&logoColor=00e5ff&labelColor=040f0a)
-![JWT](https://img.shields.io/badge/JWT-AUTH-00e5ff?style=flat-square&logo=jsonwebtokens&logoColor=00e5ff&labelColor=040f0a)
+![FastAPI](https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=ff7a3d)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-30363d?style=flat-square&logo=springboot&logoColor=ff7a3d)
+![NestJS](https://img.shields.io/badge/NestJS-30363d?style=flat-square&logo=nestjs&logoColor=ff7a3d)
+![Express](https://img.shields.io/badge/Express-30363d?style=flat-square&logo=express&logoColor=ff7a3d)
+![Bun](https://img.shields.io/badge/Bun-30363d?style=flat-square&logo=bun&logoColor=ff7a3d)
+![REST](https://img.shields.io/badge/REST-30363d?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-30363d?style=flat-square)
 
-### `// FRONTEND`
+### `// FRONTEND & MOBILE`
 
-![React](https://img.shields.io/badge/React-00ff88?style=flat-square&logo=react&logoColor=00ff88&labelColor=040f0a)
-![Vue](https://img.shields.io/badge/Vue-00ff88?style=flat-square&logo=vuedotjs&logoColor=00ff88&labelColor=040f0a)
-![Vite](https://img.shields.io/badge/Vite-00e5ff?style=flat-square&logo=vite&logoColor=00e5ff&labelColor=040f0a)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-00e5ff?style=flat-square&logo=tailwindcss&logoColor=00e5ff&labelColor=040f0a)
-![Next.js](https://img.shields.io/badge/Next.js-555?style=flat-square&logo=nextdotjs&logoColor=aaa&labelColor=040f0a)
-![React Native](https://img.shields.io/badge/React_Native-00e5ff?style=flat-square&logo=react&logoColor=00e5ff&labelColor=040f0a)
-![Tauri](https://img.shields.io/badge/Tauri-00ff88?style=flat-square&logo=tauri&logoColor=00ff88&labelColor=040f0a)
+![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=ff7a3d)
+![Vue](https://img.shields.io/badge/Vue.js-30363d?style=flat-square&logo=vuedotjs&logoColor=ff7a3d)
+![Electron](https://img.shields.io/badge/Electron-30363d?style=flat-square&logo=electron&logoColor=ff7a3d)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-30363d?style=flat-square&logo=swift&logoColor=ff7a3d)
+![Kotlin](https://img.shields.io/badge/Kotlin-30363d?style=flat-square&logo=kotlin&logoColor=ff7a3d)
 
 ### `// DATABASES`
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-STRUCTURED-00ff88?style=flat-square&logo=postgresql&logoColor=00ff88&labelColor=040f0a)
-![MongoDB](https://img.shields.io/badge/MongoDB-UNSTRUCTURED-00ff88?style=flat-square&logo=mongodb&logoColor=00ff88&labelColor=040f0a)
-![Memcached](https://img.shields.io/badge/Memcached-CACHE-00e5ff?style=flat-square&logoColor=00e5ff&labelColor=040f0a)
-![SQLite](https://img.shields.io/badge/SQLite-LOCAL-555?style=flat-square&logo=sqlite&logoColor=aaa&labelColor=040f0a)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=ff7a3d)
+![MongoDB](https://img.shields.io/badge/MongoDB-30363d?style=flat-square&logo=mongodb&logoColor=ff7a3d)
+![Redis](https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=ff7a3d)
+![Memcached](https://img.shields.io/badge/Memcached-30363d?style=flat-square)
 
-### `// DEVOPS & INFRA`
+### `// INFRA`
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-PRIMARY_OS-00ff88?style=flat-square&logo=ubuntu&logoColor=00ff88&labelColor=040f0a)
-![Hostinger VPS](https://img.shields.io/badge/Hostinger_VPS-SELF__HOSTED-00ff88?style=flat-square&logoColor=00ff88&labelColor=040f0a)
-![nginx](https://img.shields.io/badge/nginx-REVERSE_PROXY-00e5ff?style=flat-square&logo=nginx&logoColor=00e5ff&labelColor=040f0a)
-![Docker](https://img.shields.io/badge/Docker-CONTAINERS-00e5ff?style=flat-square&logo=docker&logoColor=00e5ff&labelColor=040f0a)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-00e5ff?style=flat-square&logo=githubactions&logoColor=00e5ff&labelColor=040f0a)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-DNS_%26_EDGE-00ff88?style=flat-square&logo=cloudflare&logoColor=00ff88&labelColor=040f0a)
-![Certbot](https://img.shields.io/badge/Certbot-SSL-555?style=flat-square&logoColor=aaa&labelColor=040f0a)
+![AWS](https://img.shields.io/badge/AWS-EC2_·_S3_·_Lambda_·_CloudFront_·_Route_53_·_Lightsail-30363d?style=flat-square&labelColor=0d1117)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-30363d?style=flat-square&logo=kubernetes&logoColor=ff7a3d)
+![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=ff7a3d)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-30363d?style=flat-square&logo=gitlab&logoColor=ff7a3d)
+![Linux](https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=ff7a3d)
 
-### `// AI & LLM`
+### `// AI`
 
-![Anthropic](https://img.shields.io/badge/Anthropic_API-LLM-00ff88?style=flat-square&logoColor=00ff88&labelColor=040f0a)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-INFERENCE-00e5ff?style=flat-square&logo=huggingface&logoColor=00e5ff&labelColor=040f0a)
-![RAG](https://img.shields.io/badge/RAG_PIPELINES-BUILT-00ff88?style=flat-square&labelColor=040f0a)
-![Socket.io](https://img.shields.io/badge/Socket.io-REALTIME-555?style=flat-square&logo=socketdotio&logoColor=aaa&labelColor=040f0a)
-
-### `// TOOLS`
-
-![Figma](https://img.shields.io/badge/Figma-DESIGN-00e5ff?style=flat-square&logo=figma&logoColor=00e5ff&labelColor=040f0a)
-![Playwright](https://img.shields.io/badge/Playwright-E2E-00ff88?style=flat-square&logo=playwright&logoColor=00ff88&labelColor=040f0a)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-MEDIA-00e5ff?style=flat-square&logo=ffmpeg&logoColor=00e5ff&labelColor=040f0a)
-![Framer](https://img.shields.io/badge/Framer-ANIMATION-00e5ff?style=flat-square&logo=framer&logoColor=00e5ff&labelColor=040f0a)
-
-</div>
+![Gemini](https://img.shields.io/badge/Gemini-30363d?style=flat-square&logo=googlegemini&logoColor=ff7a3d)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-30363d?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-30363d?style=flat-square&logo=ollama&logoColor=ff7a3d)
+![Agentic coding](https://img.shields.io/badge/Agentic_coding-c2410c?style=flat-square)
 
 ---
 
-*built on bun · deployed on ubuntu · maintained with intent*
+*Busan, South Korea · Python · TypeScript · Java*
 
 </div>
