@@ -21,19 +21,6 @@
 
 ---
 
-### `// NOW`
-
-**Full-Stack Platform Developer at [Circular Solution](https://circularsolution.net)**, Busan (2026-07 to present)
-
-- Integrated Toss Payments and Polar across 4+ company platforms, subscriptions and one-time payments end to end
-- Built USDC stablecoin payments for B2B trade on the company marketplace, with MoonPay for fiat ramping
-- Backend services in FastAPI, Spring Boot and NestJS, React frontends
-
-**Before:** Full-Stack Engineer at [TARMOQDA](https://tarmoqda.uz) (remote, 2025-12 to 2026-07): built a job platform end to end, owned the backend and APIs for the mobile team, integrated Hamkorbank card payments. Full-Stack Developer at [SRZ MEMOR](https://srzmemor.uz) (part-time, 2025-03 to 2025-11).
-
-**Education:** Computer Science, Dongseo University, Busan (2021 to 2025)
-
----
 
 ### `// SELECTED WORK`
 
